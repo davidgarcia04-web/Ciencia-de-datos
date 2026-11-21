@@ -15,7 +15,7 @@ Repositorio integral con el portafolio de clases, talleres prácticos, análisis
 | **[`Actividad1/`](./Actividad1)** | Análisis Exploratorio del Censo de Arbolado Urbano de Bogotá D.C. | R, R Markdown, HTML interactivo |
 | **[`clase1/`](./clase1)** | Limpieza, estructuración y diagnóstico inicial de matrices de datos | R, R Markdown, CSV/XLSX |
 | **[`Clase2/`](./Clase2)** | Taller II: Ingesta y preprocesamiento de series de consumo energético en sedes UPTC | Python, Jupyter Notebook, Pandas |
-| **[`Clase3/`](./Clase3)** | Taller II: Feature Engineering y preparación para modelado predictivo de demanda | Python, Jupyter, Scikit-Learn |
+| **[`Clase3/`](./Clase3)** | Taller II: Feature Engineering, modelado predictivo y reporte interactivo HTML | Python, Jupyter, Scikit-Learn, HTML |
 | **[`Unidad1/`](./Unidad1)** | Desarrollo conceptual y reportes de la Unidad 1 | R Markdown, DOCX |
 | **[`documentacion/`](./documentacion)** | Investigación en arquitecturas de agentes y evaluaciones ante comités de ética | PDF, DOCX |
 
